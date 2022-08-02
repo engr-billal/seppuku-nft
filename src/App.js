@@ -8,6 +8,10 @@ import Faqs from './components/Faqs'
 import FaqsRedDrops from './assets/images/FaqsRedDrops.png'
 import RoadmapRedDrops from './assets/images/RoadmapRedDrops.png'
 import VerticalSword from './assets/images/VerticalSword.png'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -34,4 +38,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
